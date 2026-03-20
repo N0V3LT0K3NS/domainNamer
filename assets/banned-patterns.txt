@@ -1,0 +1,23 @@
+# Regex patterns used for hard rejection before split validation.
+\s
+['"`’]
+\.
+/
+\\
+_
+\+
+&
+@
+:
+;
+,
+!
+\?
+\(
+\)
+\[
+\]
+\{
+\}
+xn--
+--

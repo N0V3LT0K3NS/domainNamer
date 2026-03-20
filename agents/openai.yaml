@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dot-Closure Domains"
+  short_description: "Generate valid dot-hidden word domains"
+  default_prompt: "Use $dot-closure-domains to generate and validate dot-hidden domain candidates under the Dot-Closure Protocol."

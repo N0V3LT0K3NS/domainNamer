@@ -1,0 +1,10 @@
+{
+  "uncanny": ["uncanny", "eerie", "strange", "haunted", "spectral", "weird", "liminal", "oracle", "omen"],
+  "ritual": ["ritual", "ceremony", "rite", "incantation", "choral", "sacral", "temple", "signal"],
+  "elegant": ["elegant", "refined", "graceful", "quiet", "sleek", "clean", "lucid", "noble", "polished"],
+  "technical": ["technical", "signal", "vector", "latent", "system", "protocol", "logic", "syntax", "model"],
+  "playful": ["playful", "bright", "nimble", "witty", "bounce", "spark", "joy", "prank", "glow"],
+  "occult": ["occult", "arcane", "oracle", "sigil", "veil", "spell", "omen", "cipher", "choral"],
+  "luxury": ["luxury", "velvet", "gloss", "aura", "gold", "silk", "rare", "poise", "luster"],
+  "internet": ["internet", "meme", "forum", "thread", "signal", "viral", "kernel", "glitch", "ghost"]
+}
